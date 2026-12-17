@@ -11,7 +11,7 @@ This portfolio documents my work in SEES 3050 Geospatial Programming. My final p
 
 About me
 
-I am a rheumatologist and clinical assistant professor at University of Iowa Health Care. My interests include systemic sclerosis, its pulmonary complications, and the use of epidemiology and geospatial analysis to study geographic differences in disease burden and potential environmental contributors.
+I am a rheumatologist and clinical assistant professor at University of Iowa Health Care. My interests include systemic sclerosis, its cardiopulmonary complications, and the use of epidemiology and geospatial analysis to study geographic differences in disease burden/outcomes and potential environmental contributors.
 
 [ CV (PDF)](./Gulsen%20Ozen_CV-Sept%202026.pdf)
 
