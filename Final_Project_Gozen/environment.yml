@@ -1,0 +1,19 @@
+name: iowa-ssc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas
+  - geopandas>=1.0
+  - pyogrio
+  - numpy
+  - scipy
+  - matplotlib
+  - rasterio
+  - libpysal
+  - esda
+  - spreg
+  - mgwr
+  - statsmodels
+  - openpyxl
+  - jupyterlab
